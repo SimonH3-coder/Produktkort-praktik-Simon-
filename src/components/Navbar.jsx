@@ -11,9 +11,11 @@ export function Navbar() {
     return (
         <header>
             <div>
+                <h1>Produkter uden og med centersæt</h1>
                 <nav>
                 <NavLink to="/produkt1" className={LinkClassName}>DC Mini Bike</NavLink>
                 <NavLink to="/produkt2" className={LinkClassName}>DC Super Flex</NavLink>
+                <NavLink to="/produkt3" className={LinkClassName}>DC Maxi Flex</NavLink>
 
                 </nav>
             </div>
